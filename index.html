@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио Купчинова Ильи</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Навигационное меню -->
+    <nav class="main-nav">
+        <ul>
+            <li><a href="#home">Главная</a></li>
+            <li><a href="#about">Обо мне</a></li>
+            <li><a href="#gallery">Галерея</a></li>
+            <li><a href="#contacts">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <!-- Главная секция -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <img src="personal-photo.png" alt="Фото Купчинова Ильи" class="hero-photo">
+            <h1>Купчинов Илья</h1>
+            <p>Студент первого курса</p>
+        </div>
+    </section>
+
+    <!-- Секция "Обо мне" -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2>Обо мне</h2>
+            <p>Я студент первого курса, который только погружается в мир программирования и технологий. У меня есть желание развиваться и учить что-то, также мне нравится участвовать в различных мероприятиях, люблю спорт и физическую активность. Я интересуюсь веб-разработкой, программированием и созданием интересных проектов.</p>
+            <p>Умею лично писать текст на минимум 300 символов о моих увлечениях (честно), целях и том, что я планирую достичь в ближайшее будущее, развиваясь в этой сфере.</p>
+        </div>
+    </section>
+
+    <!-- Галерея изображений -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h2>Галерея</h2>
+            <p>Некоторые из моих работ и интересных проектов:</p>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="cat1.jpg" alt="Кот 1"></div>
+                <div class="gallery-item"><img src="cat2.png" alt="Кот 2"></div>
+                <div class="gallery-item"><img src="cat3.jpg" alt="Кот 3"></div>
+                <div class="gallery-item"><img src="cat4.webp" alt="Кот 4"></div>
+                <div class="gallery-item"><img src="cat5.jpg" alt="Кот 5"></div>
+                <div class="gallery-item"><img src="cat6.jpg" alt="Кот 6"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма обратной связи -->
+    <section id="contacts" class="contacts">
+        <div class="container">
+            <h2>Связаться со мной</h2>
+            <form class="contact-form">
+                <div class="form-group">
+                    <label for="name">Имя</label>
+                    <input type="text" id="name" name="name" required placeholder="Ваше имя">
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required placeholder="your@email.com">
+                </div>
+                <div class="form-group">
+                    <label for="message">Сообщение</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Ваше сообщение..." required></textarea>
+                </div>
+                <button type="submit" class="btn-submit">Отправить</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="main-footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Купчинов Илья. Все права защищены.</p>
+            
+            <div class="contact-info">
+                <a href="tel:+79991234567" style="color: white; text-decoration: none;">+7 (999) 123-45-67</a> |
+                <a href="mailto:ikupcinov@gmail.com" style="color: white; text-decoration: none;">ikupcinov@gmail.com</a>
+            </div>
+            
+            <div class="qr-code">
+                <span>QR-код для перехода</span>
+                <img src="qr-code.webp" alt="QR-код" style="width: 150px; height: 150px; margin-top: 10px; background: #fff;">
+            </div>
+            
+            <div class="social-links">
+                <a href="https://t.me/ikupcinov" target="_blank" rel="noopener">Telegram</a>
+                <a href="https://github.com/ikupcinov" target="_blank" rel="noopener">GitHub</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
