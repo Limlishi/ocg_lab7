@@ -110,11 +110,37 @@ img {
     color: #2c3e50;
 }
 
-.about p {
+.about p,
+.education p,
+.choice p,
+.plans p,
+.skills p,
+.achievements p {
     margin-bottom: 1.5rem;
     font-size: clamp(0.95rem, 2vw, 1.1rem);
     line-height: 1.8;
     text-align: justify;
+}
+
+.education h2,
+.choice h2,
+.plans h2,
+.skills h2,
+.achievements h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    font-size: clamp(1.8rem, 5vw, 2.5rem);
+    color: #2c3e50;
+}
+
+.education,
+.choice,
+.plans,
+.skills,
+.achievements {
+    padding: 4rem 0;
+    max-width: 800px;
+    margin: 0 auto;
 }
 
 /* ===== Галерея ===== */
@@ -320,7 +346,12 @@ img {
         font-size: 0.9rem;
     }
 
-    .about p {
+    .about p,
+    .education p,
+    .choice p,
+    .plans p,
+    .skills p,
+    .achievements p {
         text-align: left;
     }
 }
